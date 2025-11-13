@@ -153,8 +153,8 @@ No license file is present in the repository. Add a LICENSE if you plan to publi
 
 ---
 
-Summary: `app.py` is the entrypoint. Keep the filename distinct from installed packages, install Streamlit in a venv, and run the app with `python -m streamlit run app.py`.
-# UseCaseING0_1
+Summary: `streamlit_app.py` is the entrypoint. Keep the filename distinct from installed packages, install Streamlit in a venv, and run the app with `python -m streamlit run app.py`.
+# SecurePrompt
 
 This project contains a Streamlit app that scrubs prompts, calls an LLM (OpenAI), and classifies text sensitivity.
 
